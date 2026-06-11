@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ley Design Communication | Témoignages & Commandes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght=300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .smooth-transition { transition: all 0.3s ease-in-out; }
+        .modal { display: none; }
+        .modal.active { display: flex; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #0b0f19; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #10b981; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-100 antialiased scroll-smooth relative">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="sticky top-0 z-40 bg-gray-950/80 backdrop-blur-md border-b border-gray-900 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-2xl font-extrabold tracking-wider text-white">
+            LEY DESIGN<span class="text-emerald-500">.</span>
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#accueil" class="hover:text-emerald-400 smooth-transition">Accueil</a>
+            <a href="#temoignages" class="hover:text-emerald-400 smooth-transition">Témoignages</a>
+            <a href="#services" class="hover:text-emerald-400 smooth-transition">Commander</a>
+        </div>
+        <button onclick="openModal('modal-general')" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold px-5 py-2 rounded-full text-sm smooth-transition flex items-center gap-2">
+            <i class="fab fa-whatsapp text-lg"></i> Contact Direct
+        </button>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="accueil" class="min-h-[60vh] flex flex-col justify-center items-center text-center px-6 bg-gradient-to-b from-gray-950 to-gray-900 border-b border-gray-900">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-500/10 px-4 py-1.5 rounded-full mb-4">Studio Graphic Professionnel</span>
+        <h1 class="text-4xl md:text-6xl font-extrabold max-w-4xl tracking-tight leading-tight mb-6">
+            Sublimez l'image de votre <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-500">Entreprise ou Ministère</span>
+        </h1>
+        <p class="text-gray-400 text-lg md:text-xl max-w-2xl mb-8">
+            Branding complet, packaging de produits, affiches événementielles et logos mémorables conçus sur-mesure.
+        </p>
+        <div class="flex gap-4">
+            <a href="#temoignages" class="bg-gray-900 hover:bg-gray-800 text-white border border-gray-800 font-semibold px-6 py-3 rounded-xl smooth-transition">
+                Voir les retours clients
+            </a>
+            <a href="#services" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-6 py-3 rounded-xl smooth-transition">
+                Lancer un projet
+            </a>
+        </div>
+    </section>
+
+    <!-- ================= FENÊTRE DE TÉMOIGNAGES 5 ÉTOILES ================= -->
+    <section id="temoignages" class="py-20 px-6 md:px-12 max-w-6xl mx-auto border-b border-gray-900">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold uppercase tracking-widest text-emerald-400 bg-emerald-500/10 px-3 py-1 rounded-full">Retours Clients</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold mt-4 mb-4">Témoignages 5 Étoiles</h2>
+            <p class="text-gray-400">Ce que disent nos partenaires à propos de la réactivité et de la créativité de Ley Design.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 shadow-md">
+                <div class="text-amber-400 flex gap-1 mb-3">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-300 text-sm italic mb-4">"Le design de notre emballage de chips est tout simplement incroyable. Les clients adorent le visuel et les couleurs éclatantes !"</p>
+                <div class="font-semibold text-white text-sm">- Responsable, Gou Lakay</div>
+            </div>
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 shadow-md">
+                <div class="text-amber-400 flex gap-1 mb-3">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-300 text-sm italic mb-4">"Toujours satisfaite pour nos affiches d'anniversaire et nos bannières chrétiennes. Le travail est propre, rapide et envoyé directement sur WhatsApp."</p>
+                <div class="font-semibold text-white text-sm">- Secrétariat, MVB Ministries</div>
+            </div>
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 shadow-md">
+                <div class="text-amber-400 flex gap-1 mb-3">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                </div>
+                <p class="text-gray-300 text-sm italic mb-4">"Service très sérieux. J'ai rempli le formulaire de brief en 7 questions en ligne, et j'ai reçu ma proposition de logo en moins de 48 heures."</p>
+                <div class="font-semibold text-white text-sm">- Directeur, Charoliken Barber</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SECTION SERVICES & SELECTION BRIEF ================= -->
+    <section id="services" class="py-20 px-6 md:px-12 max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Lancer un projet avec Ley Design</h2>
+            <p class="text-gray-400">Choisissez la catégorie de création souhaitée pour ouvrir le formulaire spécifique en 7 étapes.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 text-center">
+                <i class="fas fa-pen-nib text-3xl text-emerald-400 mb-4"></i>
+                <h3 class="text-xl font-bold mb-4">Logo & Identité</h3>
+                <button onclick="openModal('modal-form-logo')" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 rounded-xl smooth-transition text-sm">
+                    Ouvrir le Formulaire
+                </button>
+            </div>
+
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 text-center">
+                <i class="fas fa-mail-bulk text-3xl text-emerald-400 mb-4"></i>
+                <h3 class="text-xl font-bold mb-4">Flyers & Affiches</h3>
+                <button onclick="openModal('modal-form-flyer')" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 rounded-xl smooth-transition text-sm">
+                    Ouvrir le Formulaire
+                </button>
+            </div>
+
+            <div class="bg-gray-900 p-6 rounded-2xl border border-gray-800 text-center">
+                <i class="fas fa-box text-3xl text-emerald-400 mb-4"></i>
+                <h3 class="text-xl font-bold mb-4">Packaging & Autre</h3>
+                <button onclick="openModal('modal-form-packaging')" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 rounded-xl smooth-transition text-sm">
+                    Ouvrir le Formulaire
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= MODALES FORMULAIRES EN 7 QUESTIONS ================= -->
+    <!-- MODALE : LOGO -->
+    <div id="modal-form-logo" class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-gray-900 border border-gray-800 p-6 md:p-8 rounded-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-xl font-bold text-emerald-400"><i class="fas fa-file-alt mr-2"></i> Brief Création de Logo</h3>
+                <button onclick="closeModal('modal-form-logo')" class="text-gray-400 hover:text-white text-xl">&times;</button>
+            </div>
+            <form onsubmit="sendBriefWhatsApp(event, 'Création de Logo')">
+                <div class="space-y-4 text-sm">
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">1. Quel est le nom exact à intégrer sur le logo ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">2. Quel est le secteur d'activité de votre marque ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">3. Avez-vous un slogan à ajouter sous le logo ?</label>
+                        <input type="text" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">4. Quelles sont vos préférences de couleurs ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">5. Quel style visuel préférez-vous ? *</label>
+                        <select required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                            <option value="Minimaliste / Moderne">Minimaliste / Moderne</option>
+                            <option value="Blason / Emblème traditionnel">Blason / Emblème traditionnel</option>
+                            <option value="Typographique / Initiales">Typographique / Initiales</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">6. Sur quels supports ce logo sera-t-il utilisé ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">7. Votre nom complet et numéro de téléphone ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="border border-gray-800 bg-gray-950/60 p-4 rounded-xl mt-4">
+                        <span class="text-xs font-bold text-red-400 uppercase block mb-1"><i class="fas fa-wallet mr-1"></i> Référence MonCash (Facultatif)</span>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-2 text-white font-mono text-sm focus:border-red-500 outline-none" placeholder="Ex: TRX-XXXXXX (Optionnel)">
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl mt-6 smooth-transition flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i> Envoyer le Brief sur WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODALE : FLYER -->
+    <div id="modal-form-flyer" class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-gray-900 border border-gray-800 p-6 md:p-8 rounded-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-xl font-bold text-emerald-400"><i class="fas fa-file-alt mr-2"></i> Brief Affiche & Flyer</h3>
+                <button onclick="closeModal('modal-form-flyer')" class="text-gray-400 hover:text-white text-xl">&times;</button>
+            </div>
+            <form onsubmit="sendBriefWhatsApp(event, 'Flyer / Affiche')">
+                <div class="space-y-4 text-sm">
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">1. Quel est le titre ou l'événement principal ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">2. Quels sont les textes obligatoires (Date, Heure, Lieu) ? *</label>
+                        <textarea required rows="2" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500 resize-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">3. Y a-t-il des invités, artistes ou pasteurs à mentionner ?</label>
+                        <input type="text" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">4. Quel est le thème de couleur ou Dress Code exigé ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">5. Quel est le format attendu pour l'affiche ? *</label>
+                        <select required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                            <option value="Format Carré (Réseaux sociaux)">Format Carré (Réseaux sociaux)</option>
+                            <option value="Format Story (Statut WhatsApp)">Format Story (Statut WhatsApp)</option>
+                            <option value="Format Impression (Imprimerie)">Format Impression (Imprimerie)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">6. Allez-vous intégrer vos propres photos de qualité ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">7. Votre nom complet et numéro de téléphone ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="border border-gray-800 bg-gray-950/60 p-4 rounded-xl mt-4">
+                        <span class="text-xs font-bold text-red-400 uppercase block mb-1"><i class="fas fa-wallet mr-1"></i> Référence MonCash (Facultatif)</span>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-2 text-white font-mono text-sm focus:border-red-500 outline-none" placeholder="Code reçu transaction (Optionnel)">
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl mt-6 smooth-transition flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i> Envoyer le Brief sur WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODALE : PACKAGING -->
+    <div id="modal-form-packaging" class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-gray-900 border border-gray-800 p-6 md:p-8 rounded-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-xl font-bold text-emerald-400"><i class="fas fa-file-alt mr-2"></i> Brief Packaging & Conception</h3>
+                <button onclick="closeModal('modal-form-packaging')" class="text-gray-400 hover:text-white text-xl">&times;</button>
+            </div>
+            <form onsubmit="sendBriefWhatsApp(event, 'Packaging & Spécial')">
+                <div class="space-y-4 text-sm">
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">1. Pour quel type de produit est ce sachet/conception ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">2. Quelles sont les dimensions ou contraintes de taille ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">3. Quels textes ou avertissements légaux faut-il inscrire ? *</label>
+                        <textarea required rows="2" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500 resize-none"></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">4. Quelle est la palette graphique ou style ciblé ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">5. Disposez-vous déjà d'un logo de marque à intégrer ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">6. Avez-vous une idée d'illustration ou exemple précis ?</label>
+                        <input type="text" class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-gray-400 font-semibold mb-1">7. Votre nom complet et numéro de téléphone ? *</label>
+                        <input type="text" required class="w-full bg-gray-950 border border-gray-800 rounded-xl px-4 py-2 text-white outline-none focus:border-emerald-500">
+                    </div>
+                    <div class="border border-gray-800 bg-gray-950/60 p-4 rounded-xl mt-4">
+                        <span class="text-xs font-bold text-red-400 uppercase block mb-1"><i class="fas fa-wallet mr-1"></i> Référence MonCash (Facultatif)</span>
+                        <input type="text" class="w-full bg-gray-900 border border-gray-800 rounded-xl px-4 py-2 text-white font-mono text-sm focus:border-red-500 outline-none" placeholder="Code reçu transaction (Optionnel)">
+                    </div>
+                </div>
+                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl mt-6 smooth-transition flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i> Envoyer le Brief sur WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODALE GÉNÉRALE DE CONTACT -->
+    <div id="modal-general" class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-gray-900 border border-gray-800 p-6 rounded-2xl w-full max-w-sm text-center">
+            <h3 class="text-xl font-bold mb-4">Discuter d'un projet libre</h3>
+            <p class="text-gray-400 text-sm mb-6">Pour toute question sur-mesure ou demande hors formulaire, contactez directement l'équipe Ley Design.</p>
+            <div class="flex gap-4">
+                <button onclick="closeModal('modal-general')" class="w-1/2 bg-gray-800 hover:bg-gray-700 text-white font-semibold py-2.5 rounded-xl smooth-transition text-sm">Retour</button>
+                <a href="https://wa.me/message/TAOKKY73B75MK1" target="_blank" class="w-1/2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2.5 rounded-xl smooth-transition text-sm flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i> Chat WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= CHATBOT INTEGRÉ ================= -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        <div id="chat-box" class="hidden w-85 sm:w-96 bg-gray-900 border border-gray-800 rounded-2xl shadow-2xl overflow-hidden mb-3 smooth-transition flex-col">
+            <div class="bg-emerald-600 p-4 flex items-center justify-between text-white">
+                <div class="flex items-center gap-3">
+                    <div class="w-3 h-3 bg-emerald-300 rounded-full animate-pulse"></div>
+                    <div>
+                        <h5 class="font-bold text-sm">Assistant Ley Design</h5>
+                        <p class="text-[11px] text-emerald-100">Bot d'orientation automatique 🤖</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-white hover:text-gray-200 text-lg">&times;</button>
+            </div>
+            
+            <div id="chat-messages" class="p-4 h-64 overflow-y-auto space-y-3 bg-gray-950 flex flex-col custom-scrollbar">
+                <div class="bg-gray-900 text-gray-300 text-xs p-3 rounded-2xl max-w-[85%] self-start border border-gray-800/60 leading-relaxed">
+                    Bonjour ! Je suis le robot d'accueil de **Ley Design** en l'absence du graphiste principal.  
+                    <br><br>
+                    Pour que vous sachiez exactement quoi faire, **cliquez sur votre profil ci-dessous :**
+                </div>
+
+                <div id="bot-options" class="flex flex-col gap-2 max-w-[90%] self-start w-full">
+                    <button onclick="triggerBotReply('order')" class="w-full text-left bg-emerald-950/40 hover:bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-medium text-xs px-3 py-2 rounded-xl smooth-transition">
+                        📌 Comment passer une nouvelle commande ?
+                    </button>
+                    <button onclick="triggerBotReply('moncash')" class="w-full text-left bg-emerald-950/40 hover:bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-medium text-xs px-3 py-2 rounded-xl smooth-transition">
+                        💳 Comment payer avec MonCash ?
+                    </button>
+                    <button onclick="triggerBotReply('delay')" class="w-full text-left bg-emerald-950/40 hover:bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-medium text-xs px-3 py-2 rounded-xl smooth-transition">
+                        ⏱️ Quel est le délai de livraison des fichiers ?
+                    </button>
+                    <button onclick="triggerBotReply('emergency')" class="w-full text-left bg-emerald-950/40 hover:bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 font-medium text-xs px-3 py-2 rounded-xl smooth-transition">
+                        🚨 Parler urgemment sur WhatsApp
+                    </button>
+                </div>
+            </div>
+
+            <div class="p-3 border-t border-gray-800 bg-gray-900 flex gap-2">
+                <input id="chat-input" type="text" placeholder="Posez une autre question..." class="w-full bg-gray-950 border border-gray-800 rounded-xl px-3 py-1.5 text-xs text-white outline-none focus:border-emerald-500" onkeydown="if(event.key === 'Enter') sendChatMessage()">
+                <button onclick="sendChatMessage()" class="bg-emerald-600 hover:bg-emerald-500 px-3 py-1.5 rounded-xl text-white text-xs smooth-transition">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <button onclick="toggleChat()" class="bg-emerald-600 hover:bg-emerald-500 text-white p-4 rounded-full shadow-xl smooth-transition flex items-center justify-center text-xl relative">
+            <i class="fas fa-comments"></i>
+            <span class="absolute top-0 right-0 w-3 h-3 bg-emerald-400 rounded-full border border-gray-950"></span>
+        </button>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-gray-950 py-12 px-6 border-t border-gray-900 text-center text-gray-500 text-sm">
+        <p>&copy; 2026 Ley Design Communication. Tous droits réservés.</p>
+    </footer>
+
+    <!-- ================= LOGIQUE JAVASCRIPT ================= -->
+    <script>
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id).classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        function toggleChat() {
+            const chatBox = document.getElementById('chat-box');
+            chatBox.style.display = (chatBox.style.display === 'flex') ? 'none' : 'flex';
+        }
+
+        function triggerBotReply(optionKey) {
+            const chatMessages = document.getElementById('chat-messages');
+            let clientQuestion = "";
+            let botAnswer = "";
+
+            if (optionKey === 'order') {
+                clientQuestion = "Comment passer une nouvelle commande ?";
+                botAnswer = "👉 **C'est très simple !** Fermez cette petite fenêtre, puis descendez plus bas sur notre site internet dans la section **'Lancer un projet avec Ley Design'**.\n\nCliquez sur le bouton de votre choix (Logo, Flyer ou Packaging) et remplissez notre **formulaire exclusif en 7 étapes**.";
+            } else if (optionKey === 'moncash') {
+                clientQuestion = "Comment payer avec MonCash ?";
+                botAnswer = "💳 **Le module de paiement est 100% facultatif !** Vous pouvez remplir et soumettre vos briefs sans rien payer immédiatement.\n\nSi vous possédez déjà un transfert ou reçu MonCash, insérez simplement le numéro de transaction (TRX) à la fin du formulaire.";
+            } else if (optionKey === 'delay') {
+                clientQuestion = "Quel est le délai de livraison des fichiers ?";
+                botAnswer = "⏱️ **Délai standard :** Une première maquette de validation vous est soumise sous **24h à 48h maximum** après la validation de votre brief.";
+            } else if (optionKey === 'emergency') {
+                clientQuestion = "Parler urgemment sur WhatsApp";
+                botAnswer = "🚨 Je vous redirige immédiatement vers la ligne directe privée de Ley Design sur WhatsApp pour votre cas urgent...";
+                setTimeout(() => {
+                    window.open("https://wa.me/message/TAOKKY73B75MK1?text=Bonjour,%20j'ai%20besoin%20d'une%20assistance%20urgente%20concernant%20un%20projet.", '_blank');
+                }, 1500);
+            }
+
+            chatMessages.innerHTML += `<div class="bg-emerald-600 text-white text-xs p-3 rounded-2xl max-w-[85%] self-end">${clientQuestion}</div>`;
+            
+            setTimeout(() => {
+                chatMessages.innerHTML += `<div class="bg-gray-900 text-gray-300 text-xs p-3 rounded-2xl max-w-[85%] self-start border border-gray-800 leading-relaxed">🤖 ${botAnswer.replace(/\n/g, '<br>')}</div>`;
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }, 600);
+        }
+
+        function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const userText = input.value.trim();
+            if (userText !== "") {
+                const chatMessages = document.getElementById('chat-messages');
+                chatMessages.innerHTML += `<div class="bg-emerald-600 text-white text-xs p-3 rounded-2xl max-w-[85%] self-end">${userText}</div>`;
+                input.value = "";
+                
+                setTimeout(() => {
+                    chatMessages.innerHTML += `<div class="bg-gray-900 text-gray-300 text-xs p-3 rounded-2xl max-w-[85%] self-start border border-gray-800/60">🤖 Pour votre demande personnalisée : <i>"${userText}"</i>, je vous invite à cliquer pour ouvrir directement la discussion sécurisée sur notre numéro WhatsApp officiel.</div>`;
+                    chatMessages.scrollTop = chatMessages.scrollHeight;
+                    
+                    setTimeout(() => {
+                        window.open(`https://wa.me/message/TAOKKY73B75MK1?text=${encodeURIComponent("*💬 CHAT DIRECT CLIENT* \n" + userText)}`, '_blank');
+                    }, 1200);
+                }, 600);
+            }
+        }
+
+        function sendBriefWhatsApp(event, categoryName) {
+            event.preventDefault();
+            const form = event.target;
+            const fields = form.querySelectorAll('input, textarea, select');
+            
+            let q1 = fields[0].value;
+            let q2 = fields[1].value;
+            let q3 = fields[2].value || "Non spécifié";
+            let q4 = fields[3].value;
+            let q5 = fields[4].value;
+            let q6 = fields[5].value;
+            let q7 = fields[6].value;
+            let monCashRef = fields[7] && fields[7].value ? fields[7].value : "Aucun (Paiement ultérieur)";
+
+            const formattedMessage = `*📋 NOUVEAU BRIEF CLIENT - LEY DESIGN*\n` +
+                                     `*Type de travail :* ${categoryName}\n\n` +
+                                     `*1. Intitulé du projet :* ${q1}\n` +
+                                     `*2. Secteur d'activité :* ${q2}\n` +
+                                     `*3. Slogan / Éléments écrits :* ${q3}\n` +
+                                     `*4. Palette graphique / Couleurs :* ${q4}\n` +
+                                     `*5. Style esthétique demandé :* ${q5}\n` +
+                                     `*6. Supports de diffusion :* ${q6}\n` +
+                                     `*7. Coordonnées Client :* ${q7}\n\n` +
+                                     `*💳 OPTION DE PAIEMENT :*\n` +
+                                     `👉 Reçu MonCash : [ ${monCashRef} ]\n\n` +
+                                     `Merci de traiter ma demande au plus vite !`;
+
+            window.open(`https://wa.me/message/TAOKKY73B75MK1?text=${encodeURIComponent(formattedMessage)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
